@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nome": "CAFÉ",
+    "preco": 100,
+    "categoria": "GRAOS",
+    "estoque": 10
+  }
+]
